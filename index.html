@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Campus Quest</title>
+  <style>
+    body {
+      background-color: #222;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+    }
+    h1 { font-size: 3em; margin-bottom: 20px; }
+    button {
+      font-size: 1.5em;
+      padding: 10px 20px;
+      cursor: pointer;
+      border: none;
+      border-radius: 10px;
+      background-color: #4CAF50;
+      color: white;
+      transition: 0.3s;
+    }
+    button:hover { background-color: #45a049; }
+  </style>
+</head>
+<body>
+  <h1>Campus Quest</h1>
+  <button onclick="startGame()">Play Game</button>
+
+  <script>
+    function startGame() {
+      window.location.href = "game.html"; // link to your GB Studio game index
+    }
+  </script>
+</body>
+</html>
